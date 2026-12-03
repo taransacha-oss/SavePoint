@@ -35,7 +35,7 @@
 
 ## Установка
 
-1. Скачайте **`SavePoint-Setup-v0.2.0.exe`** со страницы [Releases](https://github.com/taransacha-oss/SavePoint/releases/latest) (или портативный архив `SavePoint-v0.2.0-portable.zip`).
+1. Скачайте **`SavePoint-Setup-v0.3.0.exe`** со страницы [Releases](https://github.com/taransacha-oss/SavePoint/releases/latest) (или портативный архив `SavePoint-v0.3.0-portable.zip`).
 2. Запустите установщик — права администратора не требуются (по умолчанию ставится в `%LOCALAPPDATA%\SavePoint`).
 3. Запустите **SavePoint**. Нажмите **`F9`**, чтобы показать или скрыть оверлей.
 
